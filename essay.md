@@ -27,7 +27,7 @@ More than a decade later in 1949, the American Housing Act would give cities fun
 “Considerable Jewish throughout the 5th Ave. Section. Demolition for tax purposes and poor condition. Values of residential structures is expected to continue down. Rentals have about reached a peak now. Northeast corner is the best of the entire section: North of Webster and East of Morgan. The poorest area in the territory bounded by 5th Ave., Congress St., Bedford & Erin St. has been mentioned for slum clearance.” (Nelson et al.)
 The HOLC maps laid the policy for new disinvestment in the Lower Hill, and with the new 1949 American Housing Act, developers now could take advantage of the declining conditions further exasperated by the grading system.
 
-[Jump to the map.] (index.html)
+[Click here to see the map](index.html)
 
 
 ### LOWER HILL COMMUNITY
@@ -54,8 +54,8 @@ With HOLC map’s redlining determining where black residents in the Hill could 
 
 Pittsburgh’s black population was essentially blocked into disinvestment by urban renewal, both through policy and the newly created Civic Arena project. HOLC maps from decades prior to urban renewal determined that black neighborhoods were hazardous, & unreliable to lend to, and therefore, their communities would not receive investment & banks would not lend loans or mortgages to them. When the Lower Hill was demolished, the Hill community lost the economy and social opportunity had held it together, and through the policy of HOLC, it was extremely difficult for black people to build back the community they had in the Lower Hill or beyond it.
 
-![Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, Lower Hill District. By Charles "Teenie" Harris, July 24, 1957. Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/ec22337b-f492-4d83-a0f8-44775c64efc8](images/Harris_Archive_Bethel_AME_demolition_7-24-1957.jpg)
-
+![Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, Lower Hill District.](images/Harris_Archive_Bethel_AME_demolition_7-24-1957.jpg)
+<sub>*Caption: Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, Lower Hill District. By Charles "Teenie" Harris, July 24, 1957. Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/ec22337b-f492-4d83-a0f8-44775c64efc8*</sub>
 
 
 
