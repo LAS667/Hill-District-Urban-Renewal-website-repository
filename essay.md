@@ -27,7 +27,7 @@ More than a decade later in 1949, the American Housing Act would give cities fun
 
 > “Considerable Jewish throughout the 5th Ave. Section. Demolition for tax purposes and poor condition. Values of residential structures is expected to continue down. Rentals have about reached a peak now. Northeast corner is the best of the entire section: North of Webster and East of Morgan. The poorest area in the territory bounded by 5th Ave., Congress St., Bedford & Erin St. has been mentioned for slum clearance.”
 >
-> Robert K. Nelson et al., "Mapping Inequality: Redlining in New Deal America," ed. Robert K. Nelson, American Panorama: An Atlas of United States History, 2023, https://dsl.richmond.edu/panorama/redlining/.[^3]
+> Robert K. Nelson et al., "Mapping Inequality: Redlining in New Deal America," ed. Robert K. Nelson, American Panorama: An Atlas of United States History, 2023, https://dsl.richmond.edu/panorama/redlining/. [^3]
 
 The HOLC maps laid the policy for new disinvestment in the Lower Hill, and with the new 1949 American Housing Act, developers now could take advantage of the declining conditions further exasperated by the grading system.
 
