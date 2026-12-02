@@ -10,4 +10,5 @@ A spatial history of redlining & urban renewal in the Lower Hill & other black c
 <iframe src="map/" width="100%" height="520"
 style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
-[Read the essay](essay.html)
+## The Essay
+[Click here to read the essay](essay.html)
