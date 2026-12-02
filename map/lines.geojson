@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Wylie Avenue (Hill District stretch)",
+        "Group": "street",
+        "Description": "A short stretch of Wylie Avenue, the Hill District's main street, between Devilliers Street and Elmore Street. The Lower Hill section, which ran down to Downtown, is not shown here. Add it from your Sanborn sheets.",
+        "Source": "Historical Marker Database (Ebenezer Baptist Church marker at Wylie Avenue and Devilliers Street; Crawford Grill marker at Wylie Avenue and Elmore Street)",
+        "Certainty": "Drawn as a straight line between marker locations on the street, so it is accurate to within tens of metres."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -79.980783,
+            40.444383
+          ],
+          [
+            -79.977943,
+            40.445503
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Bedford Avenue (Hill District stretch)",
+        "Group": "street",
+        "Description": "Bedford Avenue in the Hill District, drawn through the marker locations at 1727 Bedford Avenue, 2217 Bedford Avenue, and Bedford Avenue at Junilla Street (Greenlee Field).",
+        "Source": "Wikipedia, List of Pennsylvania state historical markers in Allegheny County (Pennsylvania Historical and Museum Commission)",
+        "Certainty": "Drawn as a straight line between marker locations on the street, so it is accurate to within tens of metres."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -79.98542,
+            40.44521
+          ],
+          [
+            -79.97754,
+            40.44861
+          ],
+          [
+            -79.973,
+            40.4506
+          ]
+        ]
+      }
+    }
+  ]
+}
