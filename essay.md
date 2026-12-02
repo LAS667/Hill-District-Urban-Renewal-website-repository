@@ -71,7 +71,7 @@ Childress, DaNia. “Crossroads of the World: How Urban Renewal Changed the Hill
 
 “Business Directory – Hill Community Development Corp.” Hill Community Development Corp, 15 Feb. 2024, www.hilldistrict.org/directory/. Accessed 30 Nov. 2026.
 
-Harris, Charles “Teenie.” Charles “Teenie” Harris Archive. Carnegie Museum of Art, carnegieart.org/art/charles-teenie-harris-archive/.
+Harris, Charles “Teenie.” Charles “Teenie” Harris Archive. Carnegie Museum of Art, carnegieart.org/art/charles-teenie-harris-archive/. Accessed 2 Dec. 2026.
 
 Jones, Diana Nelson. “Traces of a Lost Neighborhood.” Newsinteractive.Post-Gazette.Com, 18 June 2018, newsinteractive.post-gazette.com/lower_hill/. Accessed 30 Nov. 2026.
 
