@@ -1,2 +1,2 @@
-# Hill-District-urban-renewal-website
-This website is about the urban renewal projects that displaced people in the Hill District.
+# Hill District Urban Renewal
+This website is about how the Civic Arena urban renewal project in the Lower Hill District affected the people who lived in the Hill District.
