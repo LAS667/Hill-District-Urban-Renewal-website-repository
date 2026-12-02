@@ -5,10 +5,6 @@ title: The Essay
 
 {% include nav.html %}
 
-> this is an example of a quote, the greater than sign turns it into a block quote.
->
-> Author, *Title* (Year), page.[^3]
-
 # Progress Over People In Pittsburgh
 ## How urban renewal and redlining changed Pittsburgh's Hill District, and what it meant for the people who lived there
 In my Pennsylvanian Public School education, we were told that racism & segregation ended in the 60s with the Civil Rights movement. But it became clear to me as I was growing up in & around Philadelphia 50 years from that time, that this is far from true, especially in the built environment. It was clear to me that access to healthy food, well-maintained housing, and economic opportunity seemed disproportionately available to white people, and not available to other groups.
@@ -30,10 +26,16 @@ More than a decade later in 1949, the American Housing Act would give cities fun
 “Considerable Jewish throughout the 5th Ave. Section. Demolition for tax purposes and poor condition. Values of residential structures is expected to continue down. Rentals have about reached a peak now. Northeast corner is the best of the entire section: North of Webster and East of Morgan. The poorest area in the territory bounded by 5th Ave., Congress St., Bedford & Erin St. has been mentioned for slum clearance.” (Nelson et al.)
 The HOLC maps laid the policy for new disinvestment in the Lower Hill, and with the new 1949 American Housing Act, developers now could take advantage of the declining conditions further exasperated by the grading system.
 
+[See the map](#map)
+
+
 ### LOWER HILL COMMUNITY
 
 The Lower Hill borders Pittsburgh’s Central Business District directly, and in of itself was a place of economic opportunity for immigrants & black folk in the region. Even with its D grade, it’s noted that its location near downtown is favorable (Nelson et al.). The area was also home to plenty of businesses, religious centers, and community centers, and was also the center of the Pittsburgh jazz scene. Its nickname was the “Crossroads of the World” and was an important stop for jazz musicians touring the United States (Childress). 
 The Crawford Grill in the Lower Hill was an anchor for that jazz scene. Its building was constructed in 1917 at the corner of Wylie Avenue & Crawford Street, & the club was founded in 1930 by William “Gus” Greenlee, a community leader. He owned the Pittsburgh Crawfords – a black baseball team. Between the 1930s and 1950s, his club served as the center for the Pittsburgh jazz scene, and despite racial segregation of the time welcome musicians black & white to play. World famous jazz musicians like Ella Fitzgerald, Louis Armstrong (along with many more) played live at the Grill, whilst celebrities, activists, & athletes frequented it, including Martin Luther King Jr. In 1943 Crawford Grill No. 2 opened in the Middle Hill whilst the first still stood in the Lower Hill (Smith). In 1955, clearance for the Civic Arena would begin in the Lower Hill, destroying the over 400 businesses anchored in it. Along with it, the first Crawford Grill. (Childress).
+
+![]{}
+![]{}
 
 ### THE CIVIC ARENA
 
