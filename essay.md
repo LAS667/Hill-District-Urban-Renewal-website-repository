@@ -38,29 +38,29 @@ The HOLC maps laid the policy for new disinvestment in the Lower Hill, and with 
 
 The Lower Hill borders Pittsburgh’s Central Business District directly, and in of itself was a place of economic opportunity for immigrants & black folk in the region. Even with its D grade, it’s noted that its location near downtown is favorable.[^3] The area was also home to plenty of businesses, religious centers, and community centers, and was also the center of the Pittsburgh jazz scene. Its nickname was the “Crossroads of the World” and was an important stop for jazz musicians touring the United States.[^4]
 
-The Crawford Grill in the Lower Hill was an anchor for that jazz scene. Its building was constructed in 1917 at the corner of Wylie Avenue & Crawford Street, & the club was founded in 1930 by William “Gus” Greenlee, a community leader. He owned the Pittsburgh Crawfords – a black baseball team. Between the 1930s and 1950s, his club served as the center for the Pittsburgh jazz scene, and despite racial segregation of the time welcome musicians black & white to play. World famous jazz musicians like Ella Fitzgerald, Louis Armstrong (along with many more) played live at the Grill, whilst celebrities, activists, & athletes frequented it, including Martin Luther King Jr. In 1943 Crawford Grill No. 2 opened in the Middle Hill whilst the first still stood in the Lower Hill (Smith). 
+The Crawford Grill in the Lower Hill was an anchor for that jazz scene. Its building was constructed in 1917 at the corner of Wylie Avenue & Crawford Street, & the club was founded in 1930 by William “Gus” Greenlee, a community leader. He owned the Pittsburgh Crawfords – a black baseball team. Between the 1930s and 1950s, his club served as the center for the Pittsburgh jazz scene, and despite racial segregation of the time welcome musicians black & white to play. World famous jazz musicians like Ella Fitzgerald, Louis Armstrong (along with many more) played live at the Grill, whilst celebrities, activists, & athletes frequented it, including Martin Luther King Jr. In 1943 Crawford Grill No. 2 opened in the Middle Hill whilst the first still stood in the Lower Hill.[^5] 
 
 In 1955, clearance for the Civic Arena would begin in the Lower Hill, destroying the over 400 businesses anchored in it. Along with it, the first Crawford Grill.[^4]
 
 ![Alyce Brooks playing a mirrored piano in the Continental Bar at Crawford Grill No. 1.](images/Harris_Archive_Crawford_Grill_Alyce_Brooks_on_piano_circa-1945-1946.jpg)
 
-<sub>Charles "Teenie" Harris, Alyce Brooks playing a mirrored piano in the Continental Bar at Crawford Grill No. 1, c. 1945-1946, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/6c52b6c0-9713-47c9-b93d-465a84dbb440</sub> 
+<sub>Charles "Teenie" Harris, Alyce Brooks playing a mirrored piano in the Continental Bar at Crawford Grill No. 1, c. 1945-1946, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/6c52b6c0-9713-47c9-b93d-465a84dbb440</sub> [^6]
 
 ![Louis Armstrong, Ann Baker, and Pittsburgh Courier reporter George Brown, sitting together in booth at Crawford Grill No. 1.](images/Harris_Archive_Crawford_Grill_Louis_Armstrong_seated_at_grill.jpg)
 
-<sub>Charles "Teenie" Harris, Louis Armstrong, Ann Baker, and Pittsburgh Courier reporter George Brown, sitting together in booth at Crawford Grill No. 1, May 1945, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/7ee16f46-7081-4f93-a24c-90886e40ccf9</sub>
+<sub>Charles "Teenie" Harris, Louis Armstrong, Ann Baker, and Pittsburgh Courier reporter George Brown, sitting together in booth at Crawford Grill No. 1, May 1945, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/7ee16f46-7081-4f93-a24c-90886e40ccf9</sub> [^6]
 
 ### THE CIVIC ARENA
 
-By demolishing the Lower Hill, economic & social opportunity for black folk in Pittsburgh had been severely wounded. What was once an important neighborhood connecting the Hill to Downtown was now a buffer zone between the Central Business District & the black population of the Hill. A Pittsburgh Post-Gazette interactive map on the Lower Hill’s urban renewal shows the changes in the original street grid made between 1910, 1967, and 2018. The 1910 map shows the street grid prior to renewal, with Wylie & Webster Avenue expanding into downtown, and streets. But in the 1967 satellite image, Wylie & Webster’s connection between Crawford Street & Downtown would no longer exist, and Centre Ave & Bedford Ave between Crawford Street & Downtown appear be widened for car traffic. Where Interstate-571 now creates a large, car-centered barrier between the Hill & Downtown, whereas before, the Lower Hill & downtown urban landscapes blended into one another (Jones).
+By demolishing the Lower Hill, economic & social opportunity for black folk in Pittsburgh had been severely wounded. What was once an important neighborhood connecting the Hill to Downtown was now a buffer zone between the Central Business District & the black population of the Hill. A Pittsburgh Post-Gazette interactive map on the Lower Hill’s urban renewal shows the changes in the original street grid made between 1910, 1967, and 2018. The 1910 map shows the street grid prior to renewal, with Wylie & Webster Avenue expanding into downtown. But in the 1967 satellite image, Wylie & Webster’s connection between Crawford Street & Downtown would no longer exist, and Centre Ave & Bedford Ave between Crawford Street & Downtown appear be widened for car traffic. Also in 1967, Interstate-571 now creates a large, car-centered barrier between the Hill & Downtown, whereas before, the Lower Hill & downtown urban landscapes blended into one another.[^7]
 
 ![Photo of Civic Arena construction looking towards Downtown from the intersection of Wylie Avenue & Crawford Street.](images/Harris_Archive_Civic_Arena_Construction_circa-1959.jpg)
 
-<sub> Charles "Teenie" Harris, Photo of Civic Arena construction looking towards Downtown from the intersection of Wylie Avenue & Crawford Street, c. 1959, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/e5d87563-ed32-42c3-a2f3-aa184bb6986c</sub>
+<sub> Charles "Teenie" Harris, Photo of Civic Arena construction looking towards Downtown from the intersection of Wylie Avenue & Crawford Street, c. 1959, photograph. Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/e5d87563-ed32-42c3-a2f3-aa184bb6986c</sub> [^6]
 
-The 400 businesses destroyed for the Civic Arena’s construction would never be replaced; according to the Hill Community Development Corporation, only 35 businesses stand in the entire Hill District today (“Business Directory – Hill Community Development Corp.”).  While I could not find exact numbers on all the businesses which existed in the entire Hill District right before 1955, the fact that the entire Hill has less businesses now than only a portion of it had before 1955 makes the effects apparent.
+The 400 businesses destroyed for the Civic Arena’s construction would never be replaced; according to the Hill Community Development Corporation, only 35 businesses stand in the entire Hill District today.[^8]  While I could not find exact numbers on all the businesses which existed in the entire Hill District right before 1955, the fact that the entire Hill has less businesses now than only a portion of it had before 1955 makes the effects apparent.
 
-With HOLC map’s redlining determining where black residents in the Hill could rent & buy homes & whether they could take out mortgages & loans, most residents could only move back into the Hill which had just had its main economic & cultural backbone taken away. The policy of HOLC also prevented them from gaining investment in their own community, and whilst other predominantly black and/or minority communities existed in Pittsburgh that Lower Hill residents could move to, the few that did move somewhere other than the Hill District were still set to face the same problems the Hill faced; the same redlining which happened in the Hill District would also happen in East Liberty & Brushton (what is North Homewood today) (Nelson et al.)
+With HOLC map’s redlining determining where black residents in the Hill could rent & buy homes & whether they could take out mortgages & loans, most residents could only move back into the Hill which had just had its main economic & cultural backbone taken away. The policy of HOLC also prevented them from gaining investment in their own community, and whilst other predominantly black and/or minority communities existed in Pittsburgh that Lower Hill residents could move to, the few that did move somewhere other than the Hill District were still set to face the same problems the Hill faced; the same redlining which happened in the Hill District would also happen in East Liberty & Brushton (what is North Homewood today).[^3]
 
 ### CONCLUSION
 
@@ -68,27 +68,11 @@ Pittsburgh’s black population was essentially blocked into disinvestment by ur
 
 ![Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, Lower Hill District.](images/Harris_Archive_Bethel_AME_demolition_7-24-1957.jpg)
 
-<sub>Charles "Teenie" Harris, Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, July 24, 1957, photograph Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/ec22337b-f492-4d83-a0f8-44775c64efc8</sub>
+<sub>Charles "Teenie" Harris, Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, July 24, 1957, photograph Charles "Teenie" Harris Archive, Carnegie Museum of Art. https://collection.carnegieart.org/objects/ec22337b-f492-4d83-a0f8-44775c64efc8</sub> [^6]
 
+## What my map cannot show
 
-
-## Data and credits
-
-Childress, DaNia. “Crossroads of the World: How Urban Renewal Changed the Hill.” Heinz History Center, 20 June 2023, www.heinzhistorycenter.org/blog/crossroads-of-the-world-how-urban-renewal-changed-the-hill/. Accessed 28 Nov. 2026.
-
-“Business Directory – Hill Community Development Corp.” Hill Community Development Corp, 15 Feb. 2024, www.hilldistrict.org/directory/. Accessed 30 Nov. 2026.
-
-Harris, Charles “Teenie.” Charles “Teenie” Harris Archive. Carnegie Museum of Art, carnegieart.org/art/charles-teenie-harris-archive/. Accessed 2 Dec. 2026.
-
-Jones, Diana Nelson. “Traces of a Lost Neighborhood.” Newsinteractive.Post-Gazette.Com, 18 June 2018, newsinteractive.post-gazette.com/lower_hill/. Accessed 30 Nov. 2026.
-
-Nelson, Robert K., LaDale Winling, et al. "Mapping Inequality: Redlining in New Deal America." Edited by Robert K. Nelson, American Panorama: An Atlas of United States History, 2023, https://dsl.richmond.edu/panorama/redlining/.
-
-Pierce, Colt. "Financialization of Housing in the US." Housing & Property in US Cities, URBNST 0320, University of Pittsburgh, 5 Oct. 2026. Lecture.
-
-Smith, Brady. “The Crawford Grill.” Heinz History Center, 9 Feb. 2021, www.heinzhistorycenter.org/blog/western-pennsylvania-history-the-crawford-grill/. Accessed 29 Nov. 2026.
-
-“Hill District.” Wikipedia, Wikimedia Foundation, 7 Sept. 2023, en.wikipedia.org/wiki/Hill_District. Accessed 29 Nov. 2026.
+While this map is about the displacement of Lower Hill residents in the 60s, it is mainly about the black population & community in the Lower Hill & general Hill District. It cannot show the specific movement of people to different neighborhoods and is not designed to show the exact demographic makeup; I chose to focus on the black population because it was the largest population, but the actual makeup of the Hill was more diverse. Therefore, this map is designed primarily to show 1) the location of specific black institutions, businesses, homes, historical markers etc., 2) the places in which black people lived and were displaced to as a result of the Civic Arena project, and 3) how redlining maps correlated & contributed to disinvestment & urban decay.
 
 ## Data and Credits
 
@@ -102,15 +86,8 @@ Smith, Brady. “The Crawford Grill.” Heinz History Center, 9 Feb. 2021, www.h
 
 [^5]: Brady Smith, "The Crawford Grill," Heinz History Center, February 9, 2021, heinzhistorycenter.org.
 
-"Business Directory," Hill Community Development Corp, February 15, 2024, hilldistrict.org.
+[^6]: "Charles 'Teenie' Harris Archive," Carnegie Museum of Art, accessed December 2, 2026, carnegieart.org.
 
-"Charles 'Teenie' Harris Archive," Carnegie Museum of Art, accessed December 2, 2026, carnegieart.org.
+[^7]: Diana Nelson Jones, "Pittsburgh's Lower Hill District: Traces of a Lost Neighborhood," Pittsburgh Post-Gazette, June 18, 2018, post-gazette.com.
 
-Diana Nelson Jones, "Pittsburgh's Lower Hill District: Traces of a Lost Neighborhood," Pittsburgh Post-Gazette, June 18, 2018, post-gazette.com.
-
-
-
-
-## What my map cannot show
-
-While this map is about the displacement of Lower Hill residents in the 60s, it is mainly about the black population & community in the Lower Hill & general Hill District. It cannot show the specific movement of people to different neighborhoods and is not designed to show the exact demographic makeup; I chose to focus on the black population because it was the largest population, but the actual makeup of the Hill was more diverse. Therefore, this map is designed primarily to show 1) the location of specific black institutions, businesses, homes, historical markers etc., 2) the places in which black people lived and were displaced to as a result of the Civic Arena project, and 3) how redlining maps correlated & contributed to disinvestment & urban decay.
+[^8]: "Business Directory," Hill Community Development Corp, February 15, 2024, hilldistrict.org.
