@@ -7,6 +7,7 @@ title: The Essay
 
 # Progress Over People In Pittsburgh
 ## How urban renewal and redlining changed Pittsburgh's Hill District, and what it meant for the people who lived there
+
 In my Pennsylvanian Public School education, we were told that racism & segregation ended in the 60s with the Civil Rights movement. But it became clear to me as I was growing up in & around Philadelphia 50 years from that time, that this is far from true, especially in the built environment. It was clear to me that access to healthy food, well-maintained housing, and economic opportunity seemed disproportionately available to white people, and not available to other groups.
 
 In Pittsburgh, things are very similar, if not more apparent than in Philadelphia. Census data from 1950 shows that the entire Hill District had 53,648 people total, up 14.5% from the previous census, and served as the primary black cultural & economic center in Pittsburgh (“Hill District”). Known as the “Crossroads of The World,” the Lower Hill was one of the most important centers of Jazz, hosting musicians like Louis Armstrong (“Hill District”).  But that important center for black opportunity in Pittsburgh no longer exists; in the Summer of 1956, thousands of homes and hundreds of businesses would be razed to make way for the Civic Arena. Since then, the Hill has been stuck in urban decline & disinvestment; comparing 1950s census data & 1990 census data show a population drop of 71% (53,648 down to 15,268), also exasperated by the industrial decline of the city. In the late 20th century, 40% of its residents were below poverty level, and the vast majority of them were black. The 2010 census reports that population in the Hill was still declining from it’s 1990 census report (“Hill District”). If racism ended in the 60s, then why do decisions from that time period still disproportionally affect black people in the Hill to this day?
@@ -34,12 +35,16 @@ The HOLC maps laid the policy for new disinvestment in the Lower Hill, and with 
 The Lower Hill borders Pittsburgh’s Central Business District directly, and in of itself was a place of economic opportunity for immigrants & black folk in the region. Even with its D grade, it’s noted that its location near downtown is favorable (Nelson et al.). The area was also home to plenty of businesses, religious centers, and community centers, and was also the center of the Pittsburgh jazz scene. Its nickname was the “Crossroads of the World” and was an important stop for jazz musicians touring the United States (Childress). 
 The Crawford Grill in the Lower Hill was an anchor for that jazz scene. Its building was constructed in 1917 at the corner of Wylie Avenue & Crawford Street, & the club was founded in 1930 by William “Gus” Greenlee, a community leader. He owned the Pittsburgh Crawfords – a black baseball team. Between the 1930s and 1950s, his club served as the center for the Pittsburgh jazz scene, and despite racial segregation of the time welcome musicians black & white to play. World famous jazz musicians like Ella Fitzgerald, Louis Armstrong (along with many more) played live at the Grill, whilst celebrities, activists, & athletes frequented it, including Martin Luther King Jr. In 1943 Crawford Grill No. 2 opened in the Middle Hill whilst the first still stood in the Lower Hill (Smith). In 1955, clearance for the Civic Arena would begin in the Lower Hill, destroying the over 400 businesses anchored in it. Along with it, the first Crawford Grill. (Childress).
 
-![Alyce Brooks playing a mirrored piano in the Continental Bar at Crawford Grill No. 1]{Harris_Archive_Crawford_Grill_Alyce_Brooks_on_piano_circa-1945-1946.jpg}
-![]{}
+![Alyce Brooks playing a mirrored piano in the Continental Bar at Crawford Grill No. 1. By Charles "Teenie" Harris, c. 1945-1946. Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/6c52b6c0-9713-47c9-b93d-465a84dbb440]{Harris_Archive_Crawford_Grill_Alyce_Brooks_on_piano_circa-1945-1946.jpg}
+
+![Louis Armstrong, Ann Baker, and Pittsburgh Courier reporter George Brown, sitting together in booth at Crawford Grill No. 1. By Charles "Teenie" Harris, May 1945. Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/7ee16f46-7081-4f93-a24c-90886e40ccf9]{Harris_Archive_Crawford_Grill_Louis_Armstrong_seated_at_grill.jpg
+}
 
 ### THE CIVIC ARENA
 
 By demolishing the Lower Hill, economic & social opportunity for black folk in Pittsburgh had been severely wounded. What was once an important neighborhood connecting the Hill to Downtown was now a buffer zone between the Central Business District & the black population of the Hill. A Pittsburgh Post-Gazette interactive map on the Lower Hill’s urban renewal shows the changes in the original street grid made between 1910, 1967, and 2018. The 1910 map shows the street grid prior to renewal, with Wylie & Webster Avenue expanding into downtown, and streets. But in the 1967 satellite image, Wylie & Webster’s connection between Crawford Street & Downtown would no longer exist, and Centre Ave & Bedford Ave between Crawford Street & Downtown appear be widened for car traffic. Where Interstate-571 now creates a large, car-centered barrier between the Hill & Downtown, whereas before, the Lower Hill & downtown urban landscapes blended into one another (Jones).
+
+![Photo of Civic Arena construction looking towards Downtown from the intersection of Wylie Avenue & Crawford Street. By Charles "Teenie" Harris, c. 1959, Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/e5d87563-ed32-42c3-a2f3-aa184bb6986c]{Harris_Archive_Civic_Arena_Construction_circa-1959.jpg}
 
 The 400 businesses destroyed for the Civic Arena’s construction would never be replaced; according to the Hill Community Development Corporation, only 35 businesses stand in the entire Hill District today (“Business Directory – Hill Community Development Corp.”).  While I could not find exact numbers on all the businesses which existed in the entire Hill District right before 1955, the fact that the entire Hill has less businesses now than only a portion of it had before 1955 makes the effects apparent.
 
@@ -49,6 +54,8 @@ With HOLC map’s redlining determining where black residents in the Hill could 
 
 Pittsburgh’s black population was essentially blocked into disinvestment by urban renewal, both through policy and the newly created Civic Arena project. HOLC maps from decades prior to urban renewal determined that black neighborhoods were hazardous, & unreliable to lend to, and therefore, their communities would not receive investment & banks would not lend loans or mortgages to them. When the Lower Hill was demolished, the Hill community lost the economy and social opportunity had held it together, and through the policy of HOLC, it was extremely difficult for black people to build back the community they had in the Lower Hill or beyond it.
 
+![Demoition of the Bethel AME Church at the intersection of Wylie Avenue and Elm Street, Lower Hill District. By Charles "Teenie" Harris, July 24, 1957. Charles "Teenie" Harris Archive, Carnegie Museum of Art, Pittsburgh. https://collection.carnegieart.org/objects/ec22337b-f492-4d83-a0f8-44775c64efc8]{Harris_Archive_Bethel_AME_demolition_7-24-1957.jpg}
+
 
 
 
@@ -57,6 +64,8 @@ Pittsburgh’s black population was essentially blocked into disinvestment by ur
 Childress, DaNia. “Crossroads of the World: How Urban Renewal Changed the Hill.” Heinz History Center, 20 June 2023, www.heinzhistorycenter.org/blog/crossroads-of-the-world-how-urban-renewal-changed-the-hill/. Accessed 28 Nov. 2026.
 
 “Business Directory – Hill Community Development Corp.” Hill Community Development Corp, 15 Feb. 2024, www.hilldistrict.org/directory/. Accessed 30 Nov. 2026.
+
+Harris, Charles “Teenie.” Charles “Teenie” Harris Archive. Carnegie Museum of Art, carnegieart.org/art/charles-teenie-harris-archive/.
 
 Jones, Diana Nelson. “Traces of a Lost Neighborhood.” Newsinteractive.Post-Gazette.Com, 18 June 2018, newsinteractive.post-gazette.com/lower_hill/. Accessed 30 Nov. 2026.
 
